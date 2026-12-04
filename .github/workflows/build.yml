@@ -1,0 +1,52 @@
+name: Build UP-old mod
+
+on:
+  push:
+    branches:
+      - build/up-old-test
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Extract source archive
+        shell: pwsh
+        run: |
+          $archive = Join-Path $env:GITHUB_WORKSPACE 'Unusual-Prehistory-main-final.zip'
+          if (-not (Test-Path $archive)) {
+            throw "Source archive was not found: $archive"
+          }
+          $destination = Join-Path $env:RUNNER_TEMP 'UP-old-source'
+          Expand-Archive -LiteralPath $archive -DestinationPath $destination -Force
+          $project = Join-Path $destination 'Unusual-Prehistory-main-final'
+          if (-not (Test-Path (Join-Path $project 'gradlew.bat'))) {
+            throw "Gradle wrapper was not found in extracted project: $project"
+          }
+          "PROJECT_DIR=$project" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
+      - name: Build mod
+        shell: pwsh
+        run: |
+          Set-Location $env:PROJECT_DIR
+          .\gradlew.bat --no-daemon build --stacktrace
+
+      - name: Upload JAR files
+        uses: actions/upload-artifact@v4
+        with:
+          name: UP-old-build
+          path: ${{ runner.temp }}/UP-old-source/Unusual-Prehistory-main-final/build/libs/*.jar
+          if-no-files-found: error
+          retention-days: 14
