@@ -1,0 +1,73 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.gigantopithicus",
+				"texture_width": 256,
+				"texture_height": 256,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "Monkey",
+					"pivot": [0, -9, 0]
+				},
+				{
+					"name": "Arm1",
+					"parent": "Monkey",
+					"pivot": [-19, 36, -3],
+					"cubes": [
+						{"origin": [-31, 0, -9.5], "size": [12, 38, 12], "uv": [0, 59]}
+					]
+				},
+				{
+					"name": "Arm2",
+					"parent": "Monkey",
+					"pivot": [19, 36, -3],
+					"cubes": [
+						{"origin": [19, 0, -9.5], "size": [12, 38, 12], "uv": [0, 59], "mirror": true}
+					]
+				},
+				{
+					"name": "Body",
+					"parent": "Monkey",
+					"pivot": [0, 36, -8],
+					"rotation": [30, 0, 0],
+					"cubes": [
+						{"origin": [-19, 3, -11], "size": [38, 36, 23], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "Head",
+					"parent": "Monkey",
+					"pivot": [0, 31, -4],
+					"cubes": [
+						{"origin": [-7, 30, -17], "size": [14, 21, 14], "uv": [48, 59]},
+						{"origin": [-13, 29.95, -17.075], "size": [26, 17, 4], "uv": [48, 94]},
+						{"origin": [-5, 34, -21.075], "size": [10, 9, 4], "uv": [90, 59]},
+						{"origin": [-4, 26, -19.075], "size": [8, 8, 0], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "Leg1",
+					"parent": "Monkey",
+					"pivot": [-10, 11, 8],
+					"cubes": [
+						{"origin": [-15, 0, 4], "size": [11, 11, 11], "uv": [99, 0]}
+					]
+				},
+				{
+					"name": "Leg2",
+					"parent": "Monkey",
+					"pivot": [10, 11, 8],
+					"cubes": [
+						{"origin": [4, 0, 4], "size": [11, 11, 11], "uv": [99, 0], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

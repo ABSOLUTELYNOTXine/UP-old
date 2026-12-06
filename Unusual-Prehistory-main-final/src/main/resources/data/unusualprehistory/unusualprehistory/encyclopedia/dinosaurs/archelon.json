@@ -1,0 +1,31 @@
+{
+  "text": "archelon.txt",
+  "title": "entity.unusualprehistory.archelon",
+  "page_to_go": "unusualprehistory:dinosaurs",
+  "entity_renders": [
+    {
+      "entity": "unusualprehistory:archelon",
+      "x": 95,
+      "y": 80,
+      "page" : 0,
+      "scale": 0.5,
+      "rot_x": 30,
+      "rot_y": 225,
+      "rot_z": 0,
+      "follow_cursor": false
+    }
+  ],
+  "entity_button":[
+    {
+      "entity": "unusualprehistory:archelon",
+      "x": 350,
+      "y": 120,
+      "page" : 0,
+      "scale": 1.2,
+      "entity_scale": 0.7,
+      "offset_x": -15,
+      "offset_y": -5,
+      "hover_text": "entity.unusualprehistory.archelon"
+    }
+  ]
+}

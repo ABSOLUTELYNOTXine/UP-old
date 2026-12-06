@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGC",
+    "GZG",
+    "ROR"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass"
+    },
+    "Z": {
+      "item": "unusualprehistory:organic_ooze"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "O": {
+      "item": "unusualprehistory:amber"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "item": "unusualprehistory:incubator"
+  }
+}
+

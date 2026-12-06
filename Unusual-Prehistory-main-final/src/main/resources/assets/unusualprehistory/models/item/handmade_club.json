@@ -1,0 +1,15 @@
+{
+  "parent": "item/handheld",
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "unusualprehistory:item/handmade_club_handheld"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "unusualprehistory:item/handmade_club_gui"
+    },
+    "fixed": {
+      "parent": "unusualprehistory:item/handmade_club_gui"
+    }
+  }
+}

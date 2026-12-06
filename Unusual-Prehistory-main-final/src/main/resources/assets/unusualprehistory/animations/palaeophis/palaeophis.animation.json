@@ -1,0 +1,307 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.palaeophis.idle": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"Head": {
+					"rotation": {
+						"vector": [
+							"Math.cos((query.anim_time - 0.2) * 180) * 1",
+							"Math.sin((query.anim_time - 0.2) * 180) * -0.5",
+							"Math.cos((query.anim_time - 0.2) * 180) * -0.5"
+						]
+					},
+					"position": {
+						"vector": [
+							"Math.sin((query.anim_time - 0.3) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.3) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.3) * 180) * -0.1"
+						]
+					}
+				},
+				"Body1": {
+					"rotation": {
+						"vector": [0, -52.5, 0]
+					}
+				},
+				"Body2": {
+					"rotation": {
+						"vector": [0, 42.5, 0]
+					}
+				},
+				"Body3": {
+					"rotation": {
+						"vector": [0, 47.5, 0]
+					}
+				},
+				"Body4": {
+					"rotation": {
+						"vector": [0, 52.5, 0]
+					}
+				},
+				"Body5": {
+					"rotation": {
+						"vector": [0, 52.5, 0]
+					}
+				},
+				"Body6": {
+					"rotation": {
+						"vector": [0, -45, 0]
+					}
+				},
+				"Body7": {
+					"rotation": {
+						"vector": [0, -72.5, 0]
+					}
+				},
+				"Body8": {
+					"rotation": {
+						"vector": [0, -60, 0]
+					}
+				},
+				"Body9": {
+					"rotation": {
+						"vector": [0, -45, 0]
+					}
+				},
+				"Body10": {
+					"rotation": {
+						"vector": [0, -17.5, 0]
+					}
+				},
+				"Body11": {
+					"rotation": {
+						"vector": [0, 70, 0]
+					}
+				},
+				"Body12": {
+					"rotation": {
+						"vector": [0, 67.5, 0]
+					}
+				},
+				"Body13": {
+					"rotation": {
+						"vector": [0, 47.5, 0]
+					}
+				},
+				"Body14": {
+					"rotation": {
+						"vector": [0, 30, 0]
+					}
+				},
+				"Body15": {
+					"rotation": {
+						"vector": [0, 15, 0]
+					}
+				},
+				"Snake": {
+					"position": {
+						"vector": [0, 0, 59]
+					}
+				},
+				"Tounge": {
+					"rotation": {
+						"vector": [
+							"Math.cos((query.anim_time - 0.2) * 180) * 2",
+							"Math.sin((query.anim_time - 0.2) * 180) * -2",
+							"Math.cos((query.anim_time - 0.2) * 180) * -1"
+						]
+					},
+					"position": {
+						"0.0": {
+							"vector": [0, -1.5, 0]
+						},
+						"0.4167": {
+							"vector": [0, -1.5, -2]
+						},
+						"0.5": {
+							"vector": [0, -1.5, -15]
+						},
+						"1.0": {
+							"vector": [0, -1.5, -17]
+						},
+						"1.0833": {
+							"vector": [0, -1.5, 0]
+						}
+					}
+				}
+			}
+		},
+		"animation.palaeophis.bite": {
+			"animation_length": 0.125,
+			"bones": {
+				"UpperJaw": {
+					"rotation": {
+						"0.0": {
+							"vector": [-37.5, 0, 0]
+						},
+						"0.0417": {
+							"vector": [-15, 0, 0]
+						},
+						"0.0833": {
+							"vector": [-5, 0, 0]
+						},
+						"0.125": {
+							"vector": [0, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"animation.palaeophis.swim": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"Head": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.2) * 180) * 5", "Math.sin((query.anim_time - 0.2) * 180) * 3"]
+					},
+					"position": {
+						"vector": [
+							"Math.sin((query.anim_time - 0.1) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.1) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.1) * 180) * -0.1"
+						]
+					}
+				},
+				"Body1": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 1.2) * 180) * 10", "Math.sin((query.anim_time - 1.2) * 180) * 3"]
+					},
+					"position": {
+						"vector": [
+							"Math.sin((query.anim_time - 0.1) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.1) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.1) * 180) * -0.1"
+						]
+					}
+				},
+				"Body2": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 1.2) * 180) * 10", "Math.sin((query.anim_time - 1.2) * 180) * 3"]
+					},
+					"position": {
+						"vector": [
+							"Math.sin((query.anim_time - 0.1) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.1) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.1) * 180) * -0.1"
+						]
+					}
+				},
+				"Body3": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 1.2) * 180) * 10", "Math.sin((query.anim_time - 1.2) * 180) * 3"]
+					},
+					"position": {
+						"vector": [
+							"Math.sin((query.anim_time - 0.1) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.1) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.1) * 180) * -0.1"
+						]
+					}
+				},
+				"Body4": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.8) * 180) * 10", "Math.sin((query.anim_time - 0.8) * 180) * 3"]
+					},
+					"position": {
+						"vector": [
+							"Math.sin((query.anim_time - 0.1) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.1) * 180) * -0.1",
+							"Math.cos((query.anim_time - 0.1) * 180) * -0.1"
+						]
+					}
+				},
+				"Body5": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.8) * 180) * -15", 0]
+					}
+				},
+				"Body6": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.8) * 180) * -15", 0]
+					}
+				},
+				"Body7": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.8) * 180) * -15", 0]
+					}
+				},
+				"Body8": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.8) * 180) * -15", 0]
+					}
+				},
+				"Body9": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.4) * 180) * 20", 0]
+					}
+				},
+				"Body10": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.4) * 180) * 20", 0]
+					}
+				},
+				"Body11": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.4) * 180) * 20", 0]
+					}
+				},
+				"Body12": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.4) * 180) * 20", 0]
+					}
+				},
+				"Body13": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.2) * 180) * 25", 0]
+					}
+				},
+				"Body14": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.2) * 180) * 25", 0]
+					}
+				},
+				"Body15": {
+					"rotation": {
+						"vector": [0, "Math.cos((query.anim_time - 0.2) * 180) * 25", 0]
+					}
+				},
+				"Tounge": {
+					"rotation": {
+						"vector": [
+							"Math.cos((query.anim_time - 0.2) * 180) * 2",
+							"Math.sin((query.anim_time - 0.2) * 180) * -2",
+							"Math.cos((query.anim_time - 0.2) * 180) * -1"
+						]
+					},
+					"position": {
+						"0.0": {
+							"vector": [0, -1.5, 0]
+						},
+						"0.4167": {
+							"vector": [0, -1.5, -2]
+						},
+						"0.5": {
+							"vector": [0, -1.5, -15]
+						},
+						"1.0": {
+							"vector": [0, -1.5, -17]
+						},
+						"1.0833": {
+							"vector": [0, -1.5, 0]
+						}
+					}
+				},
+				"Snake": {
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				}
+			}
+		}
+	},
+	"geckolib_format_version": 2
+}

@@ -1,0 +1,19 @@
+package com.peeko32213.unusualprehistory.core.registry;
+
+import com.peeko32213.unusualprehistory.UnusualPrehistory;
+import com.peeko32213.unusualprehistory.common.effect.*;
+import net.minecraft.world.effect.MobEffect;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.RegistryObject;
+
+@Mod.EventBusSubscriber(modid = UnusualPrehistory.MODID, bus = Mod.EventBusSubscriber.Bus.MOD)
+public class UPEffects {
+    public static final DeferredRegister<MobEffect> EFFECT_DEF_REG = DeferredRegister.create(ForgeRegistries.MOB_EFFECTS, UnusualPrehistory.MODID);
+
+    public static final RegistryObject<MobEffect> BRACHI_PROTECTION = EFFECT_DEF_REG.register("brachi_protection", BrachisProtectionEffect::new);
+    public static final RegistryObject<MobEffect> PACHYS_MIGHT = EFFECT_DEF_REG.register("pachys_might", PachysMightEffect::new);
+    public static final RegistryObject<MobEffect> PREVENT_CLICK = EFFECT_DEF_REG.register("debilitating_toxin", PreventClickEffect::new);
+    public static final RegistryObject<MobEffect> DRAINING_VENOM = EFFECT_DEF_REG.register("draining_venom", HealthReductionEffect::new);
+}

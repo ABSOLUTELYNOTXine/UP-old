@@ -1,0 +1,65 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.tartuosteus",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 6,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 4, 0]
+				},
+				{
+					"name": "swim_control",
+					"parent": "root",
+					"pivot": [0, 4, 0]
+				},
+				{
+					"name": "body_overlay",
+					"parent": "swim_control",
+					"pivot": [0, 5, 0]
+				},
+				{
+					"name": "body",
+					"parent": "body_overlay",
+					"pivot": [0, 5, 0],
+					"cubes": [
+						{"origin": [-10, 0, -9], "size": [20, 8, 18], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "left_fin",
+					"parent": "body",
+					"pivot": [10, 7, 5],
+					"cubes": [
+						{"origin": [10, 6, 1], "size": [16, 2, 8], "uv": [0, 67]}
+					]
+				},
+				{
+					"name": "right_fin",
+					"parent": "body",
+					"pivot": [-10, 7, 5],
+					"cubes": [
+						{"origin": [-26, 6, 1], "size": [16, 2, 8], "uv": [0, 67], "mirror": true}
+					]
+				},
+				{
+					"name": "tail",
+					"parent": "body",
+					"pivot": [0, 5.5, 9],
+					"cubes": [
+						{"origin": [-2, 3, 9], "size": [4, 5, 18], "uv": [44, 26]},
+						{"origin": [0, -2, 8], "size": [0, 13, 25], "inflate": 0.0025, "uv": [0, 25]},
+						{"origin": [-3, 5, 9], "size": [6, 0, 19], "inflate": 0.0025, "uv": [43, 49]}
+					]
+				}
+			]
+		}
+	]
+}

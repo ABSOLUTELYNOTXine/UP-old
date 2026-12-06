@@ -1,0 +1,45 @@
+{
+  "title": "unusualprehistory.encyclopedia.root",
+  "text": "root/root_main.txt",
+  "item_renders": [
+    {
+      "item" : "unusualprehistory:ammonite_shell",
+      "x": 30,
+      "y": 15,
+      "page" : 0,
+      "scale": 2.5
+    }
+  ],
+  "entity_index": [
+    {
+      "page": 0,
+      "xLocation": 210,
+      "yLocation": 10,
+      "columns": 5,
+      "rows": 5
+    }
+  ],
+  "linked_page_buttons": [
+    {
+      "linked_page": "unusualprehistory:fossils",
+      "text": "unusualprehistory.root.1",
+      "x": 295,
+      "y": 35,
+      "page": 0
+    },
+    {
+      "linked_page": "unusualprehistory:tutorial",
+      "text": "unusualprehistory.root.2",
+      "x": 295,
+      "y": 65,
+      "page": 0
+    },
+    {
+      "linked_page": "unusualprehistory:dinosaurs",
+      "text": "unusualprehistory.root.4",
+      "x": 295,
+      "y": 125,
+      "page": 0
+    }
+  ]
+}

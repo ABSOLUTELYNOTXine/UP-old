@@ -1,0 +1,6 @@
+{
+    "parent": "unusualprehistory:block/templates/wide_cross",
+    "textures": {
+        "base": "unusualprehistory:block/calamophyton_middle"
+    }
+}

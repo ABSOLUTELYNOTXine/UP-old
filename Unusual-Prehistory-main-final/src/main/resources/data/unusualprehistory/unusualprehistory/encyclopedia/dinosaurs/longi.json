@@ -1,0 +1,34 @@
+{
+  "parent": "root.json",
+  "text": "longi.txt",
+  "title": "entity.unusualprehistory.longisquama",
+  "page_to_go": "unusualprehistory:dinosaurs",
+  "recipes": [
+  ],
+  "entity_renders": [
+    {
+      "entity": "unusualprehistory:longisquama",
+      "x": 100,
+      "y": 95,
+      "page" : 0,
+      "scale": 1.2,
+      "rot_x": 30,
+      "rot_y": 225,
+      "rot_z": 0,
+      "follow_cursor": false
+    }
+  ],
+  "entity_button":[
+    {
+      "entity": "unusualprehistory:longisquama",
+      "x": 320,
+      "y": 40,
+      "page" : 0,
+      "scale": 1.2,
+      "entity_scale": 0.85,
+      "offset_x": 4,
+      "offset_y": -4,
+      "hover_text": "entity.unusualprehistory.longisquama"
+    }
+  ]
+}

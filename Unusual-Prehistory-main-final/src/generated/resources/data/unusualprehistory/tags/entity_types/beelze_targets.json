@@ -1,0 +1,23 @@
+{
+  "values": [
+    "minecraft:chicken",
+    "minecraft:rabbit",
+    "minecraft:silverfish",
+    "minecraft:spider",
+    "minecraft:cave_spider",
+    "minecraft:bee",
+    "minecraft:endermite",
+    {
+      "id": "alexsmobs:rattlesnake",
+      "required": false
+    },
+    {
+      "id": "naturalist:snake",
+      "required": false
+    },
+    {
+      "id": "naturalist:rattlesnake",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "text": "megalania.txt",
+  "title": "entity.unusualprehistory.megalania",
+  "page_to_go": "unusualprehistory:dinosaurs",
+  "entity_renders": [
+    {
+      "entity": "unusualprehistory:megalania",
+      "x": 100,
+      "y": 90,
+      "page" : 0,
+      "scale": 0.6,
+      "rot_x": 30,
+      "rot_y": 225,
+      "rot_z": 0,
+      "follow_cursor": false
+    }
+  ],
+  "entity_button":[
+    {
+      "entity": "unusualprehistory:megalania",
+      "x": 320,
+      "y": 160,
+      "page" : 0,
+      "scale": 1.2,
+      "entity_scale": 0.5,
+      "offset_x": -16,
+      "offset_y": -14,
+      "hover_text": "entity.unusualprehistory.megalania"
+    }
+  ]
+}

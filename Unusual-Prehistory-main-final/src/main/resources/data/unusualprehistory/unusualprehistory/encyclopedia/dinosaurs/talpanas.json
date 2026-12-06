@@ -1,0 +1,31 @@
+{
+  "text": "talpanas.txt",
+  "title": "entity.unusualprehistory.talpanas",
+  "page_to_go": "unusualprehistory:dinosaurs",
+  "entity_renders": [
+    {
+      "entity": "unusualprehistory:talpanas",
+      "x": 95,
+      "y": 95,
+      "page" : 0,
+      "scale": 1.5,
+      "rot_x": 30,
+      "rot_y": 225,
+      "rot_z": 0,
+      "follow_cursor": false
+    }
+  ],
+  "entity_button":[
+    {
+      "entity": "unusualprehistory:talpanas",
+      "x": 290,
+      "y": 40,
+      "page" : 0,
+      "scale": 1.2,
+      "entity_scale": 1.0,
+      "offset_x": -2.75,
+      "offset_y": -4,
+      "hover_text": "entity.unusualprehistory.talpanas"
+    }
+  ]
+}

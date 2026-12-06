@@ -1,0 +1,7 @@
+{
+  "parent": "block/coral_fan",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fan": "unusualprehistory:block/dead_clathrodictyon_fan"
+  }
+}

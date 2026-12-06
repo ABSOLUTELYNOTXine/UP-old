@@ -1,0 +1,33 @@
+{
+  "text": "psilo.txt",
+  "title": "entity.unusualprehistory.psilopterus",
+  "page_to_go": "unusualprehistory:dinosaurs",
+  "entity_button":[
+    {
+      "entity": "unusualprehistory:psilopterus",
+      "x": 290,
+      "y": 60,
+      "page" : 0,
+      "scale": 1.2,
+      "entity_scale": 0.8,
+      "offset_x": 0,
+      "offset_y": -3,
+      "hover_text": "entity.unusualprehistory.psilopterus"
+    }
+  ],
+  "recipes": [
+  ],
+  "entity_renders": [
+    {
+      "entity": "unusualprehistory:psilopterus",
+      "x": 97,
+      "y": 100,
+      "page" : 0,
+      "scale": 1.2,
+      "rot_x": 30,
+      "rot_y": 225,
+      "rot_z": 0,
+      "follow_cursor": false
+    }
+  ]
+}

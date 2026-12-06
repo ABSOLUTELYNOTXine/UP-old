@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "O O",
+    " O "
+  ],
+  "key": {
+    "O": {
+      "tag": "unusualprehistory:opal_gems"
+    }
+  },
+  "result": {
+    "item": "unusualprehistory:opalescent_shuriken",
+    "count": 2
+  }
+}

@@ -1,0 +1,1355 @@
+{
+  "majunga_idle": {
+    "sounds": [
+        "unusualprehistory:entity/majunga/majunga_idle_0",
+        "unusualprehistory:entity/majunga/majunga_idle_1",
+        "unusualprehistory:entity/majunga/majunga_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.majunga_idle"
+  },
+  "majunga_attack": {
+    "sounds": [
+        "unusualprehistory:entity/majunga/majunga_attack_0",
+        "unusualprehistory:entity/majunga/majunga_attack_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.majunga_attack"
+  },
+  "majunga_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/majunga/majunga_hurt_0",
+        "unusualprehistory:entity/majunga/majunga_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.majunga_hurt"
+  },
+  "majunga_death": {
+    "sounds": [
+        "unusualprehistory:entity/majunga/majunga_death_0",
+        "unusualprehistory:entity/majunga/majunga_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.majunga_death"
+  },
+  "majunga_step": {
+    "sounds": [
+        "unusualprehistory:entity/majunga/majunga_step_0",
+        "unusualprehistory:entity/majunga/majunga_step_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.majunga_step"
+  },
+
+  "anuro_idle": {
+    "sounds": [
+        "unusualprehistory:entity/anuro/anuro_idle_0",
+        "unusualprehistory:entity/anuro/anuro_idle_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.anuro_idle"
+  },
+  "anuro_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/anuro/anuro_hurt_0",
+        "unusualprehistory:entity/anuro/anuro_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.anuro_hurt"
+  },
+  "anuro_death": {
+    "sounds": [
+        "unusualprehistory:entity/anuro/anuro_death_0",
+        "unusualprehistory:entity/anuro/anuro_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.anuro_death"
+  },
+
+  "cotylorhynchus_idle": {
+    "sounds": [
+        "unusualprehistory:entity/cotylorhynchus/cotylorhynchus_idle_0",
+        "unusualprehistory:entity/cotylorhynchus/cotylorhynchus_idle_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.cotylorhynchus_idle"
+  },
+  "cotylorhynchus_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/cotylorhynchus/cotylorhynchus_hurt_0",
+        "unusualprehistory:entity/cotylorhynchus/cotylorhynchus_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.cotylorhynchus_hurt"
+  },
+  "cotylorhynchus_death": {
+    "sounds": [
+        "unusualprehistory:entity/cotylorhynchus/cotylorhynchus_death_0",
+        "unusualprehistory:entity/cotylorhynchus/cotylorhynchus_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.cotylorhynchus_death"
+  },
+  "cotylorhynchus_burp": {
+    "sounds": [
+      "unusualprehistory:entity/cotylorhynchus/cotylorhynchus_burp_0",
+      "unusualprehistory:entity/cotylorhynchus/cotylorhynchus_burp_1",
+      "unusualprehistory:entity/cotylorhynchus/cotylorhynchus_burp_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.cotylorhynchus_burp"
+  },
+
+  "edaphosaurus_idle": {
+    "sounds": [
+        "unusualprehistory:entity/edaphosaurus/edaphosaurus_idle_0",
+        "unusualprehistory:entity/edaphosaurus/edaphosaurus_idle_1",
+        "unusualprehistory:entity/edaphosaurus/edaphosaurus_idle_2",
+        "unusualprehistory:entity/edaphosaurus/edaphosaurus_idle_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.edaphosaurus_idle"
+  },
+  "edaphosaurus_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/edaphosaurus/edaphosaurus_hurt_0",
+        "unusualprehistory:entity/edaphosaurus/edaphosaurus_hurt_1",
+        "unusualprehistory:entity/edaphosaurus/edaphosaurus_hurt_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.edaphosaurus_hurt"
+  },
+  "edaphosaurus_death": {
+    "sounds": [
+        "unusualprehistory:entity/edaphosaurus/edaphosaurus_death_0",
+        "unusualprehistory:entity/edaphosaurus/edaphosaurus_death_1",
+        "unusualprehistory:entity/edaphosaurus/edaphosaurus_death_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.edaphosaurus_death"
+  },
+
+  "estemmenosuchus_idle": {
+    "sounds": [
+      "unusualprehistory:entity/estemmenosuchus/idle_0",
+      "unusualprehistory:entity/estemmenosuchus/idle_1",
+      "unusualprehistory:entity/estemmenosuchus/idle_2",
+      "unusualprehistory:entity/estemmenosuchus/idle_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.estemmenosuchus_idle"
+  },
+  "estemmenosuchus_hurt": {
+    "sounds": [
+      "unusualprehistory:entity/estemmenosuchus/hurt_0",
+      "unusualprehistory:entity/estemmenosuchus/hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.estemmenosuchus_hurt"
+  },
+  "estemmenosuchus_death": {
+    "sounds": [
+      "unusualprehistory:entity/estemmenosuchus/death_0",
+      "unusualprehistory:entity/estemmenosuchus/death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.estemmenosuchus_death"
+  },
+  "estemmenosuchus_bellow": {
+    "sounds": [
+      "unusualprehistory:entity/estemmenosuchus/bellow_0",
+      "unusualprehistory:entity/estemmenosuchus/bellow_1",
+      "unusualprehistory:entity/estemmenosuchus/bellow_2",
+      "unusualprehistory:entity/estemmenosuchus/bellow_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.estemmenosuchus_bellow"
+  },
+  "estemmenosuchus_warn": {
+    "sounds": [
+      "unusualprehistory:entity/estemmenosuchus/warn_0",
+      "unusualprehistory:entity/estemmenosuchus/warn_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.estemmenosuchus_warn"
+  },
+
+  "dunk_attack": {
+    "sounds": [
+        "unusualprehistory:entity/dunk/dunk_attack_0",
+        "unusualprehistory:entity/dunk/dunk_attack_1",
+        "unusualprehistory:entity/dunk/dunk_attack_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.dunk_attack"
+  },
+  "dunk_death": {
+    "sounds": [
+        "unusualprehistory:entity/dunk/dunk_death_0",
+        "unusualprehistory:entity/dunk/dunk_death_1",
+        "unusualprehistory:entity/dunk/dunk_death_2",
+        "unusualprehistory:entity/dunk/dunk_death_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.dunk_death"
+  },
+  "dunk_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/dunk/dunk_hurt_0",
+        "unusualprehistory:entity/dunk/dunk_hurt_1",
+        "unusualprehistory:entity/dunk/dunk_hurt_2",
+        "unusualprehistory:entity/dunk/dunk_hurt_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.dunk_hurt"
+  },
+
+  "ammonite_hurt": {
+    "sounds": [
+      "unusualprehistory:entity/ammonite/ammonite_hurt_0",
+      "unusualprehistory:entity/ammonite/ammonite_hurt_1",
+      "unusualprehistory:entity/ammonite/ammonite_hurt_2",
+      "unusualprehistory:entity/ammonite/ammonite_hurt_3",
+      "unusualprehistory:entity/ammonite/ammonite_hurt_4"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.ammonite_hurt"
+  },
+  "ammonite_flop": {
+    "sounds": [
+      "unusualprehistory:entity/ammonite/ammonite_flop_0",
+      "unusualprehistory:entity/ammonite/ammonite_flop_1",
+      "unusualprehistory:entity/ammonite/ammonite_flop_2",
+      "unusualprehistory:entity/ammonite/ammonite_flop_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.ammonite_flop"
+  },
+  "ammonite_death": {
+    "sounds": [
+      "unusualprehistory:entity/ammonite/ammonite_hurt_0",
+      "unusualprehistory:entity/ammonite/ammonite_hurt_1",
+      "unusualprehistory:entity/ammonite/ammonite_hurt_2",
+      "unusualprehistory:entity/ammonite/ammonite_hurt_3",
+      "unusualprehistory:entity/ammonite/ammonite_hurt_4"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.ammonite_death"
+  },
+
+  "diplo_hurt": {
+    "sounds": [
+      {
+        "name": "unusualprehistory:entity/diplo/diplo_hurt_0",
+        "pitch": 1.5
+      },
+      {
+        "name": "unusualprehistory:entity/diplo/diplo_hurt_1",
+        "pitch": 1.5
+      },
+      {
+        "name": "unusualprehistory:entity/diplo/diplo_hurt_2",
+        "pitch": 1.5
+      }
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.diplo_hurt"
+  },
+  "diplo_idle": {
+    "sounds": [
+      {
+        "name": "unusualprehistory:entity/diplo/diplo_idle_0",
+        "pitch": 1.5
+      },
+      {
+        "name": "unusualprehistory:entity/diplo/diplo_idle_1",
+        "pitch": 1.5
+      },
+      {
+        "name": "unusualprehistory:entity/diplo/diplo_idle_2",
+        "pitch": 1.5
+      }
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.diplo_idle"
+  },
+  "diplo_death": {
+    "sounds": [
+      {
+        "name": "unusualprehistory:entity/diplo/diplo_death_0",
+        "pitch": 1.5
+      },
+      {
+        "name": "unusualprehistory:entity/diplo/diplo_death_1",
+        "pitch": 1.5
+      },
+      {
+        "name": "unusualprehistory:entity/diplo/diplo_death_2",
+        "pitch": 1.5
+      }
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.diplo_death"
+  },
+
+  "hyneria_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/hyneria/hyneria_hurt_0",
+        "unusualprehistory:entity/hyneria/hyneria_hurt_1",
+        "unusualprehistory:entity/hyneria/hyneria_hurt_2",
+        "unusualprehistory:entity/hyneria/hyneria_hurt_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hyneria_hurt"
+  },
+  "hyneria_attack": {
+    "sounds": [
+      {
+        "name": "unusualprehistory:entity/hyneria/hyneria_attack_0",
+        "pitch": 1.5
+      },
+      {
+        "name": "unusualprehistory:entity/hyneria/hyneria_attack_1",
+        "pitch": 1.5
+      },
+      {
+        "name": "unusualprehistory:entity/hyneria/hyneria_attack_2",
+        "pitch": 1.5
+      }
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hyneria_attack"
+  },
+  "hyneria_death": {
+    "sounds": [
+        "unusualprehistory:entity/hyneria/hyneria_death_0",
+        "unusualprehistory:entity/hyneria/hyneria_death_1",
+        "unusualprehistory:entity/hyneria/hyneria_death_2",
+        "unusualprehistory:entity/hyneria/hyneria_death_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hyneria_death"
+  },
+  "hyneria_jump": {
+    "sounds": [
+      "unusualprehistory:entity/hyneria/hyneria_jump_0",
+      "unusualprehistory:entity/hyneria/hyneria_jump_1",
+      "unusualprehistory:entity/hyneria/hyneria_jump_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hyneria_jump"
+  },
+
+  "beelze_idle": {
+    "sounds": [
+        "unusualprehistory:entity/beelze/beelze_idle_0",
+        "unusualprehistory:entity/beelze/beelze_idle_1",
+        "unusualprehistory:entity/beelze/beelze_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.beelze_idle"
+  },
+  "beelze_attack": {
+    "sounds": [
+        "unusualprehistory:entity/beelze/beelze_attack_0",
+        "unusualprehistory:entity/beelze/beelze_attack_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.beelze_attack"
+  },
+  "beelze_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/beelze/beelze_hurt_0",
+        "unusualprehistory:entity/beelze/beelze_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.beelze_hurt"
+  },
+  "beelze_death": {
+    "sounds": [
+        "unusualprehistory:entity/beelze/beelze_death_0",
+        "unusualprehistory:entity/beelze/beelze_death_1",
+        "unusualprehistory:entity/beelze/beelze_death_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.beelze_death"
+  },
+
+  "unicorn_idle": {
+    "sounds": [
+      "unusualprehistory:entity/unicorn/unicorn_idle_0",
+      "unusualprehistory:entity/unicorn/unicorn_idle_1",
+      "unusualprehistory:entity/unicorn/unicorn_idle_2",
+      "unusualprehistory:entity/unicorn/unicorn_idle_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.unicorn_idle"
+  },
+  "unicorn_hurt": {
+    "sounds": [
+      "unusualprehistory:entity/unicorn/unicorn_hurt_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.unicorn_hurt"
+  },
+  "unicorn_death": {
+    "sounds": [
+      "unusualprehistory:entity/unicorn/unicorn_death_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.unicorn_death"
+  },
+
+  "tyrannosaurus_bite": {
+    "sounds": [
+        "unusualprehistory:entity/tyrannosaurus/bite_0",
+        "unusualprehistory:entity/tyrannosaurus/bite_1",
+        "unusualprehistory:entity/tyrannosaurus/bite_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_bite"
+  },
+  "tyrannosaurus_death": {
+    "sounds": [
+        "unusualprehistory:entity/tyrannosaurus/death_0",
+        "unusualprehistory:entity/tyrannosaurus/death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_death"
+  },
+  "tyrannosaurus_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/tyrannosaurus/hurt_0",
+        "unusualprehistory:entity/tyrannosaurus/hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_hurt"
+  },
+  "tyrannosaurus_idle": {
+    "sounds": [
+        "unusualprehistory:entity/tyrannosaurus/idle_0",
+        "unusualprehistory:entity/tyrannosaurus/idle_1",
+        "unusualprehistory:entity/tyrannosaurus/idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_idle"
+  },
+  "tyrannosaurus_aggressive": {
+    "sounds": [
+      "unusualprehistory:entity/tyrannosaurus/aggro_0",
+      "unusualprehistory:entity/tyrannosaurus/aggro_1",
+      "unusualprehistory:entity/tyrannosaurus/aggro_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_aggressive"
+  },
+  "tyrannosaurus_step": {
+    "sounds": [
+        "unusualprehistory:entity/tyrannosaurus/step_0",
+        "unusualprehistory:entity/tyrannosaurus/step_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_step"
+  },
+  "tyrannosaurus_stomp_attack": {
+    "sounds": [
+        "unusualprehistory:entity/tyrannosaurus/stomp_attack_0",
+        "unusualprehistory:entity/tyrannosaurus/stomp_attack_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_stomp_attack"
+  },
+  "tyrannosaurus_tail_swipe": {
+    "sounds": [
+        "unusualprehistory:entity/tyrannosaurus/tail_swipe_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_tail_swipe"
+  },
+  "tyrannosaurus_roar": {
+    "sounds": [
+      "unusualprehistory:entity/tyrannosaurus/roar_0",
+      "unusualprehistory:entity/tyrannosaurus/roar_1",
+      "unusualprehistory:entity/tyrannosaurus/roar_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_roar"
+  },
+  "tyrannosaurus_sniff": {
+    "sounds": [
+      "unusualprehistory:entity/tyrannosaurus/sniff_0",
+      "unusualprehistory:entity/tyrannosaurus/sniff_1",
+      "unusualprehistory:entity/tyrannosaurus/sniff_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_sniff"
+  },
+  "tyrannosaurus_revive": {
+    "sounds": [
+      "unusualprehistory:entity/tyrannosaurus/revive"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tyrannosaurus_revive"
+  },
+
+  "triceratops_death": {
+    "sounds": [
+        "unusualprehistory:entity/triceratops/triceratops_death_0",
+        "unusualprehistory:entity/triceratops/triceratops_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.triceratops_death"
+  },
+  "triceratops_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/triceratops/triceratops_hurt_0",
+        "unusualprehistory:entity/triceratops/triceratops_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.triceratops_hurt"
+  },
+  "triceratops_idle": {
+    "sounds": [
+        "unusualprehistory:entity/triceratops/triceratops_idle_0",
+        "unusualprehistory:entity/triceratops/triceratops_idle_1",
+        "unusualprehistory:entity/triceratops/triceratops_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.triceratops_idle"
+  },
+  "triceratops_chatter": {
+    "sounds": [
+      "unusualprehistory:entity/triceratops/triceratops_chatter_0",
+      "unusualprehistory:entity/triceratops/triceratops_chatter_1",
+      "unusualprehistory:entity/triceratops/triceratops_chatter_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.triceratops_chatter"
+  },
+  "triceratops_warn": {
+    "sounds": [
+      "unusualprehistory:entity/triceratops/triceratops_warn_0",
+      "unusualprehistory:entity/triceratops/triceratops_warn_1",
+      "unusualprehistory:entity/triceratops/triceratops_warn_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.triceratops_warn"
+  },
+
+  "brachiosaurus_death": {
+    "sounds": [
+        "unusualprehistory:entity/brachiosaurus/brachiosaurus_death_0",
+        "unusualprehistory:entity/brachiosaurus/brachiosaurus_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.brachiosaurus_death"
+  },
+  "brachiosaurus_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/brachiosaurus/brachiosaurus_hurt_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.brachiosaurus_hurt"
+  },
+  "brachiosaurus_idle": {
+    "sounds": [
+        "unusualprehistory:entity/brachiosaurus/brachiosaurus_idle_0",
+        "unusualprehistory:entity/brachiosaurus/brachiosaurus_idle_1",
+        "unusualprehistory:entity/brachiosaurus/brachiosaurus_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.brachiosaurus_idle"
+  },
+  "brachiosaurus_step": {
+    "sounds": [
+        "unusualprehistory:entity/brachiosaurus/brachiosaurus_step_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.brachiosaurus_step"
+  },
+  "brachiosaurus_toss": {
+    "sounds": [
+        "unusualprehistory:entity/brachiosaurus/brachiosaurus_toss"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.brachiosaurus_toss"
+  },
+  "brachiosaurus_stomp": {
+    "sounds": [
+      "unusualprehistory:entity/brachiosaurus/brachiosaurus_stomp_0",
+      "unusualprehistory:entity/brachiosaurus/brachiosaurus_stomp_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.brachiosaurus_stomp"
+  },
+
+  "encrusted_death": {
+    "sounds": [
+        "unusualprehistory:entity/encrusted/encrusted_death_0",
+        "unusualprehistory:entity/encrusted/encrusted_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.encrusted_death"
+  },
+  "encrusted_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/encrusted/encrusted_hurt_0",
+        "unusualprehistory:entity/encrusted/encrusted_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.encrusted_hurt"
+  },
+  "encrusted_idle": {
+    "sounds": [
+        "unusualprehistory:entity/encrusted/encrusted_idle_0",
+        "unusualprehistory:entity/encrusted/encrusted_idle_1",
+        "unusualprehistory:entity/encrusted/encrusted_idle_2",
+        "unusualprehistory:entity/encrusted/encrusted_idle_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.encrusted_idle"
+  },
+  "encrusted_melee": {
+    "sounds": [
+        "unusualprehistory:entity/encrusted/encrusted_melee_0",
+        "unusualprehistory:entity/encrusted/encrusted_melee_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.encrusted_melee"
+  },
+  "encrusted_spit": {
+    "sounds": [
+        "unusualprehistory:entity/encrusted/encrusted_spit_0",
+        "unusualprehistory:entity/encrusted/encrusted_spit_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.encrusted_spit"
+  },
+
+  "velociraptor_attack": {
+    "sounds": [
+        "unusualprehistory:entity/velociraptor/velociraptor_attack_0",
+        "unusualprehistory:entity/velociraptor/velociraptor_attack_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.velociraptor_attack"
+  },
+  "velociraptor_death": {
+    "sounds": [
+        "unusualprehistory:entity/velociraptor/velociraptor_death_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.velociraptor_death"
+  },
+  "velociraptor_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/velociraptor/velociraptor_hurt_0",
+        "unusualprehistory:entity/velociraptor/velociraptor_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.velociraptor_hurt"
+  },
+  "velociraptor_idle": {
+    "sounds": [
+        "unusualprehistory:entity/velociraptor/velociraptor_idle_0",
+        "unusualprehistory:entity/velociraptor/velociraptor_idle_1",
+        "unusualprehistory:entity/velociraptor/velociraptor_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.velociraptor_idle"
+  },
+  "velociraptor_search": {
+    "sounds": [
+        "unusualprehistory:entity/velociraptor/velociraptor_search"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.velociraptor_search"
+  },
+
+  "pachycephalosaurus_death": {
+    "sounds": [
+        "unusualprehistory:entity/pachycephalosaurus/death_0",
+        "unusualprehistory:entity/pachycephalosaurus/death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.pachycephalosaurus_death"
+  },
+  "pachycephalosaurus_headbutt": {
+    "sounds": [
+        "unusualprehistory:entity/pachycephalosaurus/headbutt_0",
+        "unusualprehistory:entity/pachycephalosaurus/headbutt_1",
+        "unusualprehistory:entity/pachycephalosaurus/headbutt_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.pachycephalosaurus_headbutt"
+  },
+  "pachycephalosaurus_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/pachycephalosaurus/hurt_0",
+        "unusualprehistory:entity/pachycephalosaurus/hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.pachycephalosaurus_hurt"
+  },
+  "pachycephalosaurus_idle": {
+    "sounds": [
+        "unusualprehistory:entity/pachycephalosaurus/idle_0",
+        "unusualprehistory:entity/pachycephalosaurus/idle_1",
+        "unusualprehistory:entity/pachycephalosaurus/idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.pachycephalosaurus_idle"
+  },
+  "pachycephalosaurus_warn": {
+    "sounds": [
+        "unusualprehistory:entity/pachycephalosaurus/warn_0",
+        "unusualprehistory:entity/pachycephalosaurus/warn_1",
+        "unusualprehistory:entity/pachycephalosaurus/warn_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.pachycephalosaurus_warn"
+  },
+
+  "eryon_death": {
+    "sounds": [
+        "unusualprehistory:entity/eryon/eryon_death_0",
+        "unusualprehistory:entity/eryon/eryon_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.eryon_death"
+  },
+  "eryon_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/eryon/eryon_hurt_0",
+        "unusualprehistory:entity/eryon/eryon_hurt_1",
+        "unusualprehistory:entity/eryon/eryon_hurt_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.eryon_hurt"
+  },
+  "eryon_idle": {
+    "sounds": [
+        "unusualprehistory:entity/eryon/eryon_idle_0",
+        "unusualprehistory:entity/eryon/eryon_idle_1",
+        "unusualprehistory:entity/eryon/eryon_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.eryon_idle"
+  },
+
+  "austro_bite": {
+    "sounds": [
+        "unusualprehistory:entity/austro/austro_bite_0",
+        "unusualprehistory:entity/austro/austro_bite_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.austro_bite"
+  },
+  "austro_death": {
+    "sounds": [
+        "unusualprehistory:entity/austro/austro_death_0",
+        "unusualprehistory:entity/austro/austro_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.austro_death"
+  },
+  "austro_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/austro/austro_hurt_0",
+        "unusualprehistory:entity/austro/austro_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.austro_hurt"
+  },
+  "austro_idle": {
+    "sounds": [
+        "unusualprehistory:entity/austro/austro_idle_0",
+        "unusualprehistory:entity/austro/austro_idle_1",
+        "unusualprehistory:entity/austro/austro_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.austro_idle"
+  },
+  "austro_preen": {
+    "sounds": [
+        "unusualprehistory:entity/austro/austro_preen_0",
+        "unusualprehistory:entity/austro/austro_preen_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.austro_preen"
+  },
+
+  "hwachavenator_shoot": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/shoot_0",
+      "unusualprehistory:entity/hwachavenator/shoot_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_shoot"
+  },
+
+  "hwachavenator_acuti_death": {
+    "sounds": [
+        "unusualprehistory:entity/hwachavenator/acuti_death_0",
+        "unusualprehistory:entity/hwachavenator/acuti_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_death"
+  },
+  "hwachavenator_acuti_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/hwachavenator/acuti_hurt_0",
+        "unusualprehistory:entity/hwachavenator/acuti_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_hurt"
+  },
+  "hwachavenator_acuti_idle": {
+    "sounds": [
+        "unusualprehistory:entity/hwachavenator/acuti_idle_0",
+        "unusualprehistory:entity/hwachavenator/acuti_idle_1",
+        "unusualprehistory:entity/hwachavenator/acuti_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_idle"
+  },
+  "hwachavenator_acuti_roar": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/acuti_roar_0",
+      "unusualprehistory:entity/hwachavenator/acuti_roar_1",
+      "unusualprehistory:entity/hwachavenator/acuti_roar_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_roar"
+  },
+
+  "hwachavenator_truculentus_death": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/truculentus_death_0",
+      "unusualprehistory:entity/hwachavenator/truculentus_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_death"
+  },
+  "hwachavenator_truculentus_hurt": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/truculentus_hurt_0",
+      "unusualprehistory:entity/hwachavenator/truculentus_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_hurt"
+  },
+  "hwachavenator_truculentus_idle": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/truculentus_idle_0",
+      "unusualprehistory:entity/hwachavenator/truculentus_idle_1",
+      "unusualprehistory:entity/hwachavenator/truculentus_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_idle"
+  },
+  "hwachavenator_truculentus_roar": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/truculentus_roar_0",
+      "unusualprehistory:entity/hwachavenator/truculentus_roar_1",
+      "unusualprehistory:entity/hwachavenator/truculentus_roar_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_roar"
+  },
+
+  "hwachavenator_venenum_death": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/venenum_death_0",
+      "unusualprehistory:entity/hwachavenator/venenum_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_death"
+  },
+  "hwachavenator_venenum_hurt": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/venenum_hurt_0",
+      "unusualprehistory:entity/hwachavenator/venenum_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_hurt"
+  },
+  "hwachavenator_venenum_idle": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/venenum_idle_0",
+      "unusualprehistory:entity/hwachavenator/venenum_idle_1",
+      "unusualprehistory:entity/hwachavenator/venenum_idle_2",
+      "unusualprehistory:entity/hwachavenator/venenum_idle_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_idle"
+  },
+  "hwachavenator_venenum_roar": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/venenum_roar_0",
+      "unusualprehistory:entity/hwachavenator/venenum_roar_1",
+      "unusualprehistory:entity/hwachavenator/venenum_roar_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_roar"
+  },
+
+  "hwachavenator_fabulosa_idle": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/fabulosa_idle_0",
+      "unusualprehistory:entity/hwachavenator/fabulosa_idle_1",
+      "unusualprehistory:entity/hwachavenator/fabulosa_idle_2",
+      "unusualprehistory:entity/hwachavenator/fabulosa_idle_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_idle"
+  },
+  "hwachavenator_fabulosa_hurt": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/fabulosa_hurt_0",
+      "unusualprehistory:entity/hwachavenator/fabulosa_hurt_1",
+      "unusualprehistory:entity/hwachavenator/fabulosa_hurt_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_hurt"
+  },
+  "hwachavenator_fabulosa_death": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/fabulosa_death_0",
+      "unusualprehistory:entity/hwachavenator/fabulosa_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_death"
+  },
+  "hwachavenator_fabulosa_roar": {
+    "sounds": [
+      "unusualprehistory:entity/hwachavenator/fabulosa_roar_0",
+      "unusualprehistory:entity/hwachavenator/fabulosa_roar_1",
+      "unusualprehistory:entity/hwachavenator/fabulosa_roar_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.hwachavenator_acuti_roar"
+  },
+
+  "kentrosaurus_death": {
+    "sounds": [
+        "unusualprehistory:entity/kentrosaurus/death_0",
+        "unusualprehistory:entity/kentrosaurus/death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.kentrosaurus_death"
+  },
+  "kentrosaurus_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/kentrosaurus/hurt_0",
+        "unusualprehistory:entity/kentrosaurus/hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.kentrosaurus_hurt"
+  },
+  "kentrosaurus_idle": {
+    "sounds": [
+        "unusualprehistory:entity/kentrosaurus/idle_0",
+        "unusualprehistory:entity/kentrosaurus/idle_1",
+        "unusualprehistory:entity/kentrosaurus/idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.kentrosaurus_idle"
+  },
+
+  "tail_swipe": {
+    "sounds": [
+        "unusualprehistory:entity/tail_swipe_0",
+        "unusualprehistory:entity/tail_swipe_1",
+        "unusualprehistory:entity/tail_swipe_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tail_swipe"
+  },
+
+  "ulughbegsaurus_bite": {
+    "sounds": [
+        "unusualprehistory:entity/ulughbegsaurus/bite_0",
+        "unusualprehistory:entity/ulughbegsaurus/bite_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.ulughbegsaurus_bite"
+  },
+  "ulughbegsaurus_death": {
+    "sounds": [
+        "unusualprehistory:entity/ulughbegsaurus/death_0",
+        "unusualprehistory:entity/ulughbegsaurus/death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.ulughbegsaurus_death"
+  },
+  "ulughbegsaurus_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/ulughbegsaurus/hurt_0",
+        "unusualprehistory:entity/ulughbegsaurus/hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.ulughbegsaurus_hurt"
+  },
+  "ulughbegsaurus_idle": {
+    "sounds": [
+        "unusualprehistory:entity/ulughbegsaurus/idle_0",
+        "unusualprehistory:entity/ulughbegsaurus/idle_1",
+        "unusualprehistory:entity/ulughbegsaurus/idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.ulughbegsaurus_idle"
+  },
+
+  "antarcto_death": {
+    "sounds": [
+        "unusualprehistory:entity/antarcto/antarcto_death_0",
+        "unusualprehistory:entity/antarcto/antarcto_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.antarcto_death"
+  },
+  "antarcto_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/antarcto/antarcto_hurt_0",
+        "unusualprehistory:entity/antarcto/antarcto_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.antarcto_hurt"
+  },
+  "antarcto_idle": {
+    "sounds": [
+        "unusualprehistory:entity/antarcto/antarcto_idle_0",
+        "unusualprehistory:entity/antarcto/antarcto_idle_1",
+        "unusualprehistory:entity/antarcto/antarcto_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.antarcto_idle"
+  },
+
+  "rex_boombox": {
+    "sounds": [
+        "unusualprehistory:block/rex_boombox"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.rex_boombox"
+  },
+
+  "giganto_death": {
+    "sounds": [
+        "unusualprehistory:entity/giganto/giganto_death_0",
+        "unusualprehistory:entity/giganto/giganto_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.giganto_death"
+  },
+  "giganto_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/giganto/giganto_hurt_0",
+        "unusualprehistory:entity/giganto/giganto_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.giganto_hurt"
+  },
+  "giganto_idle": {
+    "sounds": [
+        "unusualprehistory:entity/giganto/giganto_idle_0",
+        "unusualprehistory:entity/giganto/giganto_idle_1",
+        "unusualprehistory:entity/giganto/giganto_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.giganto_idle"
+  },
+  "giganto_trade": {
+    "sounds": [
+        "unusualprehistory:entity/giganto/giganto_trade_0",
+        "unusualprehistory:entity/giganto/giganto_trade_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.giganto_trade"
+  },
+
+  "mammoth_death": {
+    "sounds": [
+        "unusualprehistory:entity/mammoth/mammoth_death_0",
+        "unusualprehistory:entity/mammoth/mammoth_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.mammoth_death"
+  },
+  "mammoth_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/mammoth/mammoth_hurt_0",
+        "unusualprehistory:entity/mammoth/mammoth_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.mammoth_hurt"
+  },
+  "mammoth_idle": {
+    "sounds": [
+        "unusualprehistory:entity/mammoth/mammoth_idle_0",
+        "unusualprehistory:entity/mammoth/mammoth_idle_1",
+        "unusualprehistory:entity/mammoth/mammoth_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.mammoth_idle"
+  },
+
+  "paracer_death": {
+    "sounds": [
+        "unusualprehistory:entity/paracer/paracer_death_0",
+        "unusualprehistory:entity/paracer/paracer_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.paracer_death"
+  },
+  "paracer_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/paracer/paracer_hurt_0",
+        "unusualprehistory:entity/paracer/paracer_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.paracer_hurt"
+  },
+  "paracer_idle": {
+    "sounds": [
+        "unusualprehistory:entity/paracer/paracer_idle_0",
+        "unusualprehistory:entity/paracer/paracer_idle_1",
+        "unusualprehistory:entity/paracer/paracer_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.paracer_idle"
+  },
+  "paracer_stomp": {
+    "sounds": [
+        "unusualprehistory:entity/paracer/paracer_stomp_0",
+        "unusualprehistory:entity/paracer/paracer_stomp_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.paracer_stomp"
+  },
+
+  "talpanas_death": {
+    "sounds": [
+        "unusualprehistory:entity/talpanas/death_0",
+        "unusualprehistory:entity/talpanas/death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.talpanas_death"
+  },
+  "talpanas_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/talpanas/hurt_0",
+        "unusualprehistory:entity/talpanas/hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.talpanas_hurt"
+  },
+  "talpanas_panic": {
+    "sounds": [
+        "unusualprehistory:entity/talpanas/panic_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.talpanas_panic"
+  },
+  "talpanas_idle": {
+    "sounds": [
+        "unusualprehistory:entity/talpanas/idle_0",
+        "unusualprehistory:entity/talpanas/idle_1",
+        "unusualprehistory:entity/talpanas/idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.talpanas_idle"
+  },
+
+  "telecrex_death": {
+    "sounds": [
+      "unusualprehistory:entity/telecrex/telecrex_death_0",
+      "unusualprehistory:entity/telecrex/telecrex_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.telecrex_death"
+  },
+  "telecrex_hurt": {
+    "sounds": [
+      "unusualprehistory:entity/telecrex/telecrex_hurt_0",
+      "unusualprehistory:entity/telecrex/telecrex_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.telecrex_hurt"
+  },
+  "telecrex_idle": {
+    "sounds": [
+      "unusualprehistory:entity/telecrex/telecrex_idle_0",
+      "unusualprehistory:entity/telecrex/telecrex_idle_1",
+      "unusualprehistory:entity/telecrex/telecrex_idle_2",
+      "unusualprehistory:entity/telecrex/telecrex_idle_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.telecrex_idle"
+  },
+  "telecrex_flap": {
+    "sounds": [
+      "unusualprehistory:entity/telecrex/telecrex_flap_0",
+      "unusualprehistory:entity/telecrex/telecrex_flap_1",
+      "unusualprehistory:entity/telecrex/telecrex_flap_2",
+      "unusualprehistory:entity/telecrex/telecrex_flap_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.telecrex_flap"
+  },
+
+  "crocarina": {
+    "sounds": [
+        "unusualprehistory:item/crocarina/crocarina_0",
+        "unusualprehistory:item/crocarina/crocarina_1",
+        "unusualprehistory:item/crocarina/crocarina_2",
+        "unusualprehistory:item/crocarina/crocarina_3",
+        "unusualprehistory:item/crocarina/crocarina_4",
+        "unusualprehistory:item/crocarina/crocarina_5"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.crocarina"
+  },
+
+  "barinasuchus_death": {
+    "sounds": [
+        "unusualprehistory:entity/barinasuchus/death_0",
+        "unusualprehistory:entity/barinasuchus/death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.barinasuchus_death"
+  },
+  "barinasuchus_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/barinasuchus/hurt_0",
+        "unusualprehistory:entity/barinasuchus/hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.barinasuchus_hurt"
+  },
+  "barinasuchus_idle": {
+    "sounds": [
+        "unusualprehistory:entity/barinasuchus/idle_0",
+        "unusualprehistory:entity/barinasuchus/idle_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.barinasuchus_idle"
+  },
+  "barinasuchus_bite": {
+    "sounds": [
+      "unusualprehistory:entity/barinasuchus/bite_0",
+      "unusualprehistory:entity/barinasuchus/bite_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.barinasuchus_bite"
+  },
+
+  "megather_death": {
+    "sounds": [
+        "unusualprehistory:entity/megather/megather_death_0",
+        "unusualprehistory:entity/megather/megather_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.megather_death"
+  },
+  "megather_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/megather/megather_hurt_0",
+        "unusualprehistory:entity/megather/megather_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.megather_hurt"
+  },
+  "megather_idle": {
+    "sounds": [
+        "unusualprehistory:entity/megather/megather_idle_0",
+        "unusualprehistory:entity/megather/megather_idle_1",
+        "unusualprehistory:entity/megather/megather_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.megather_idle"
+  },
+
+  "smilodon_death": {
+    "sounds": [
+        "unusualprehistory:entity/smilodon/smilodon_death_0",
+        "unusualprehistory:entity/smilodon/smilodon_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.smilodon_death"
+  },
+  "smilodon_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/smilodon/smilodon_hurt_0",
+        "unusualprehistory:entity/smilodon/smilodon_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.smilodon_hurt"
+  },
+  "smilodon_idle": {
+    "sounds": [
+        "unusualprehistory:entity/smilodon/smilodon_idle_0",
+        "unusualprehistory:entity/smilodon/smilodon_idle_1",
+        "unusualprehistory:entity/smilodon/smilodon_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.smilodon_idle"
+  },
+
+  "zulogae_disc": {
+    "sounds": [
+      {
+        "name": "unusualprehistory:music/zulogae_disc",
+        "stream": true
+      }
+    ]
+  },
+  "encased_disc": {
+    "sounds": [
+      {
+        "name": "unusualprehistory:music/encased_disc",
+        "stream": true
+      }
+    ]
+  },
+  "opalescence_disc": {
+    "sounds": [
+      {
+        "name": "unusualprehistory:music/opalescence_disc",
+        "stream": true
+      }
+    ]
+  },
+  "tarifying_disc": {
+    "sounds": [
+      {
+        "name": "unusualprehistory:music/tarifying_disc",
+        "stream": true
+      }
+    ]
+  },
+
+  "palaeo_death": {
+    "sounds": [
+        "unusualprehistory:entity/palaeo/palaeo_death_0",
+        "unusualprehistory:entity/palaeo/palaeo_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.palaeo_death"
+  },
+  "palaeo_bite": {
+    "sounds": [
+        "unusualprehistory:entity/palaeo/palaeo_bite_0",
+        "unusualprehistory:entity/palaeo/palaeo_bite_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.palaeo_bite"
+  },
+  "palaeo_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/palaeo/palaeo_hurt_0",
+        "unusualprehistory:entity/palaeo/palaeo_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.palaeo_hurt"
+  },
+  "palaeo_idle": {
+    "sounds": [
+        "unusualprehistory:entity/palaeo/palaeo_idle_0",
+        "unusualprehistory:entity/palaeo/palaeo_idle_1",
+        "unusualprehistory:entity/palaeo/palaeo_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.palaeo_idle"
+  },
+
+  "tar_pop": {
+    "sounds": [
+        "unusualprehistory:block/tar/tar_pop_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tar_pop"
+  },
+  "tar_ambient": {
+    "sounds": [
+        "unusualprehistory:block/tar/tar_ambient_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.tar_ambient"
+  },
+
+  "megalania_death": {
+    "sounds": [
+        "unusualprehistory:entity/megalania/megalania_death_0",
+        "unusualprehistory:entity/megalania/megalania_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.megalania_death"
+  },
+  "megalania_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/megalania/megalania_hurt_0",
+        "unusualprehistory:entity/megalania/megalania_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.megalania_hurt"
+  },
+  "megalania_idle": {
+    "sounds": [
+        "unusualprehistory:entity/megalania/megalania_idle_0",
+        "unusualprehistory:entity/megalania/megalania_idle_1",
+        "unusualprehistory:entity/megalania/megalania_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.megalania_idle"
+  },
+  "megalania_bite": {
+    "sounds": [
+      "unusualprehistory:entity/megalania/megalania_bite_0",
+      "unusualprehistory:entity/megalania/megalania_bite_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.megalania_bite"
+  },
+
+  "sludge_death": {
+    "sounds": [
+        "unusualprehistory:entity/sludge/sludge_death_0",
+        "unusualprehistory:entity/sludge/sludge_death_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.sludge_death"
+  },
+  "sludge_hurt": {
+    "sounds": [
+        "unusualprehistory:entity/sludge/sludge_hurt_0",
+        "unusualprehistory:entity/sludge/sludge_hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.sludge_hurt"
+  },
+  "sludge_idle": {
+    "sounds": [
+        "unusualprehistory:entity/sludge/sludge_idle_0",
+        "unusualprehistory:entity/sludge/sludge_idle_1",
+        "unusualprehistory:entity/sludge/sludge_idle_2"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.sludge_idle"
+  },
+  "sludge_slam": {
+    "sounds": [
+        "unusualprehistory:entity/sludge/sludge_slam_0",
+        "unusualprehistory:entity/sludge/sludge_slam_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.sludge_slam"
+  },
+  "sludge_slap": {
+    "sounds": [
+        "unusualprehistory:entity/sludge/sludge_slap_0",
+        "unusualprehistory:entity/sludge/sludge_slap_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.sludge_slap"
+  },
+
+  "leedsichthys_hurt": {
+    "sounds": [
+      "unusualprehistory:entity/leedsichthys/leedsichthys_hurt_0",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_hurt_1",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_hurt_2",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_hurt_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.leedsichthys_hurt"
+  },
+  "leedsichthys_idle": {
+    "sounds": [
+      "unusualprehistory:entity/leedsichthys/leedsichthys_idle_0",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_idle_1",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_idle_2",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_idle_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.leedsichthys_idle"
+  },
+  "leedsichthys_flop": {
+    "sounds": [
+      "unusualprehistory:entity/leedsichthys/leedsichthys_flop_0",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_flop_1",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_flop_2",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_flop_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.leedsichthys_flop"
+  },
+  "leedsichthys_death": {
+    "sounds": [
+      "unusualprehistory:entity/leedsichthys/leedsichthys_death_0",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_death_1",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_death_2",
+      "unusualprehistory:entity/leedsichthys/leedsichthys_death_3"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.leedsichthys_death"
+  },
+
+  "kimmeridgebrachypteraeschnidium_flap": {
+    "sounds": [
+      "unusualprehistory:entity/kimmeridgebrachypteraeschnidium/loop_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.kimmeridgebrachypteraeschnidium_flap"
+  },
+  "kimmeridgebrachypteraeschnidium_hurt": {
+    "sounds": [
+      "unusualprehistory:entity/kimmeridgebrachypteraeschnidium/hurt_0",
+      "unusualprehistory:entity/kimmeridgebrachypteraeschnidium/hurt_1"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.kimmeridgebrachypteraeschnidium_hurt"
+  },
+  "kimmeridgebrachypteraeschnidium_death": {
+    "sounds": [
+      "unusualprehistory:entity/kimmeridgebrachypteraeschnidium/death_0"
+    ],
+    "subtitle": "unusualprehistory.sound.subtitle.kimmeridgebrachypteraeschnidium_death"
+  }
+}

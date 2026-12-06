@@ -1,0 +1,31 @@
+{
+  "text": "kentro.txt",
+  "title": "entity.unusualprehistory.kentrosaurus",
+  "page_to_go": "unusualprehistory:dinosaurs",
+  "entity_renders": [
+    {
+      "entity": "unusualprehistory:kentrosaurus",
+      "x": 98,
+      "y": 100,
+      "page" : 0,
+      "scale": 0.65,
+      "rot_x": 30,
+      "rot_y": 225,
+      "rot_z": 0,
+      "follow_cursor": false
+    }
+  ],
+  "entity_button":[
+    {
+      "entity": "unusualprehistory:kentrosaurus",
+      "x": 290,
+      "y": 160,
+      "page" : 0,
+      "scale": 1.2,
+      "entity_scale": 0.6,
+      "offset_x": -7.5,
+      "offset_y": -9,
+      "hover_text": "entity.unusualprehistory.kentrosaurus"
+    }
+  ]
+}

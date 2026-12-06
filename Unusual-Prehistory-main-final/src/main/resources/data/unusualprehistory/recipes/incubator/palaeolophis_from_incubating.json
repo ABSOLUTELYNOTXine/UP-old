@@ -1,0 +1,9 @@
+{
+  "type": "unusualprehistory:incubating",
+  "ingredients": [
+    {
+      "item": "unusualprehistory:palaeo_embryo"
+    }
+  ],
+  "output": "unusualprehistory:palaeophis_hatchling"
+}

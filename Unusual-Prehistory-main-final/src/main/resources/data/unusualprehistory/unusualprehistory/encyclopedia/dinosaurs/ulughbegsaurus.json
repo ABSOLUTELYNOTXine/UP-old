@@ -1,0 +1,31 @@
+{
+  "text": "ulugh.txt",
+  "title": "entity.unusualprehistory.ulughbegsaurus",
+  "page_to_go": "unusualprehistory:dinosaurs",
+  "entity_renders": [
+    {
+      "entity": "unusualprehistory:ulughbegsaurus",
+      "x": 97,
+      "y": 107,
+      "page" : 0,
+      "scale": 0.6,
+      "rot_x": 30,
+      "rot_y": 225,
+      "rot_z": 0,
+      "follow_cursor": false
+    }
+  ],
+  "entity_button":[
+    {
+      "entity": "unusualprehistory:ulughbegsaurus",
+      "x": 290,
+      "y": 40,
+      "page" : 0,
+      "scale": 1.2,
+      "entity_scale": 0.5,
+      "offset_x": -10,
+      "offset_y": 5,
+      "hover_text": "entity.unusualprehistory.ulughbegsaurus"
+    }
+  ]
+}

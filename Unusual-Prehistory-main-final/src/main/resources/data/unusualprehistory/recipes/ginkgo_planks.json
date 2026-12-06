@@ -1,0 +1,13 @@
+{
+  "type": "crafting_shapeless",
+  "group": "planks",
+  "ingredients": [
+    {
+      "item": "unusualprehistory:ginkgo_log"
+    }
+  ],
+  "result": {
+    "item": "unusualprehistory:ginkgo_planks",
+    "count": 4
+  }
+}

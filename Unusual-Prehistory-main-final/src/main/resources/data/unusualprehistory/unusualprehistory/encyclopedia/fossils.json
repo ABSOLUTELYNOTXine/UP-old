@@ -1,0 +1,17 @@
+{
+  "title": "unusualprehistory.encyclopedia.fossils",
+  "text": "root/root_fossil.txt",
+  "linked_page_buttons": [],
+  "item_renders": [
+    {
+      "item" : "unusualprehistory:fossil_ores",
+      "x": 30,
+      "y": 15,
+      "page" : 0,
+      "scale": 2.5
+    }
+  ],
+  "recipes": [],
+  "tabula_renders": [],
+  "entity_renders": []
+}

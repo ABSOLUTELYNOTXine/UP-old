@@ -1,0 +1,31 @@
+{
+  "text": "gigantopithicus.txt",
+  "title": "entity.unusualprehistory.gigantopithicus",
+  "page_to_go": "unusualprehistory:dinosaurs",
+  "entity_renders": [
+    {
+      "entity": "unusualprehistory:gigantopithicus",
+      "x": 95,
+      "y": 100,
+      "page" : 0,
+      "scale": 0.7,
+      "rot_x": 30,
+      "rot_y": 225,
+      "rot_z": 0,
+      "follow_cursor": false
+    }
+  ],
+  "entity_button":[
+    {
+      "entity": "unusualprehistory:gigantopithicus",
+      "x": 320,
+      "y": 160,
+      "page" : 0,
+      "scale": 1.2,
+      "entity_scale": 0.5,
+      "offset_x": -5,
+      "offset_y": 0,
+      "hover_text": "entity.unusualprehistory.gigantopithicus"
+    }
+  ]
+}

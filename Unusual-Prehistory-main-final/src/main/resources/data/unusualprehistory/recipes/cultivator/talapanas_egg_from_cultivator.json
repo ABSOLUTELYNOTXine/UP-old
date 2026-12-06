@@ -1,0 +1,11 @@
+{
+  "type": "unusualprehistory:cultivator",
+  "ingredients": [
+    {
+      "item": "unusualprehistory:talpanas_flask"
+    }
+  ],
+  "output": {
+    "item": "unusualprehistory:talpanas_egg"
+  }
+}

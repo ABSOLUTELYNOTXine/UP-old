@@ -1,0 +1,15 @@
+{
+  "parent": "item/handheld",
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "unusualprehistory:item/primal_macuahuitl_handheld"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "unusualprehistory:item/primal_macuahuitl_gui"
+    },
+    "fixed": {
+      "parent": "unusualprehistory:item/primal_macuahuitl_gui"
+    }
+  }
+}

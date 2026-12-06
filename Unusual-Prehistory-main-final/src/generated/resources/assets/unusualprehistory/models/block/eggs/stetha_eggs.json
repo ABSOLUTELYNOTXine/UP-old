@@ -1,0 +1,6 @@
+{
+  "parent": "unusualprehistory:block/templates/flat_water_egg",
+  "textures": {
+    "texture": "unusualprehistory:block/eggs/stetha_eggs"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:fishing_rod"
+    },
+    {
+      "item": "unusualprehistory:raw_coty"
+    }
+  ],
+  "result": {
+    "item": "unusualprehistory:meat_on_a_stick"
+  }
+}
